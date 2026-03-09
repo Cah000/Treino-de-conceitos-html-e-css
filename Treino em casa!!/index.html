@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+    * {
+
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+
+    }
+
+
+    body {
+
+        font-family: 'Segoe UI', sans-serif;
+        /* Define a fonte padrão */
+        background-color: #f9f9f9;
+        /* Cor de fundo cinza claro */
+        display: flex;
+        /* Ativa o modo Flexbox para alinhar itens */
+        justify-content: center;
+        /* Centraliza o conteúdo de forma horizontal */
+        align-items: center;
+        /* Centraliza o conteúdo de forma vertical */
+        min-height: 100vh;
+        /* Faz o body ter no mínimo a altura da tela */
+        padding: 20px;
+        /* Adiciona um pouco de espaçamento interno */
+
+    }
+
+
+    /* Bloco que segura a imagem e o texto */
+    #total {
+
+        background: white;
+        /* Cor de fundo branca para o "cartão" */
+        display: flex;
+        /* Faz imagem e texto ficarem lado a lado */
+        flex-wrap: wrap;
+        /* Se não couber (no celular), joga o texto para baixo */
+        max-width: 900px;
+        /* Largura máxima do cartão */
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        /* Cria uma sombra leve */
+        border-radius: 15px;
+        /* Arredonda as bordas do cartão */
+        overflow: hidden;
+        /* Garante que a imagem não saia das bordas arredondadas */
+
+    }
+
+
+    /* Ajusta o espaço da imagem */
+    #container {
+
+        flex: 1 1 400px;
+        /* Ocupa pelo menos 400px de largura */
+
+    }
+
+
+    /* Imagem que está DENTRO do container */
+    #container img {
+
+        width: 100%;
+        /* A imagem ocupa toda a largura do container */
+        height: 100%;
+        /* A imagem ocupa toda a altura disponível */
+        object-fit: cover;
+        /* Corta a imagem perfeitamente sem achatar */
+
+    }
+
+
+    /* Área de texto */
+    #content {
+
+        flex: 1 1 400px;
+        /* Ocupa o espaço restante ao lado da imagem */
+        padding: 40px;
+        /* Espaçamento interno para o texto não encostar na borda */
+        text-align: justify;
+        /* Faz as linhas do texto terminarem todas na mesma largura */
+
+    }
+
+
+    /* Apenas no título dentro do content */
+    #content h1 {
+
+        margin-bottom: 20px;
+        /* Espaço entre o título e o parágrafo */
+        color: #d35400;
+        /* Cor laranja para o título */
+        text-align: left
+    }
+
+
+    button {
+
+        border: none;
+        background-color: #d35400;
+        color: rgb(255, 255, 255);
+        padding: 15px 35px;
+        border-radius: 50px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        text-align: center;
+        transition: all 0.3s;
+        width: fit-content;
+        margin-top: 15px;
+
+    }
+
+
+    button:hover {
+
+        background-color: rgb(247, 135, 60);
+        transform: translateY(-5px);
+        box-shadow: 0 5px 10px rgb(143, 75, 29);
+
+    }
+
+    /* 1. Definindo o roteiro da animação */
+    @keyframes aparecerSuave {
+        from {
+            /* Onde começa: invisível e 50px para baixo */
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        to {
+            /* Onde termina: visível e na posição original */
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* 2. Dando o "play" no elemento que você quer animar */
+    #total {
+        animation: aparecerSuave 1s ease-out;
+    }
+</style>
+
+
+
+<body>
+    <main id="total">
+
+
+        <div id="container">
+            <img src="nhoque-de-batata-1-1024x640.jpg" alt="" width="400">
+        </div>
+
+
+        <section id="content">
+
+
+            <h1>Welcome to My Nhoque!</h1>
+            <p>Em 2016 coloquei como uma das metas do ano "Aprender a fazer um bom nhoque", mas foi só no final de 2018
+                que finalmente fiz um nhoque com cara e sabor de nhoque. Um prato que eu pensei "Eu pagaria por isso em
+                um restaurante.</p>
+
+
+            <a href="/home/catho/Treino em casa!!/tela2.html"><button id="clickMe">Click Me!</button> </a>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
